@@ -1,0 +1,69 @@
+/*--- CHẾ ĐỘ SÁNG MẶC ĐỊNH ---*/
+.container {
+    border: 1px solid #d8d8d8;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.container p {
+    padding: 0 25px;
+}
+
+h1 {
+    padding: 0 25px;
+}
+
+section {
+    background-color: #f0f4ff;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    border: 0.5px solid;
+    border-radius: 999px;
+    background-color: transparent;
+    width: 400px;
+    height: 40px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+/*--- CHẾ ĐỘ TỐI ---*/
+.dark-mode .container {
+    border: 1px solid #d8d8d8;
+    border-radius: 12px;
+    padding: 12px;
+    background-color: #1f1f21;
+    color: #d8d8d8;
+}
+
+.dark-mode .container p {
+    padding: 0 25px;
+}
+
+.dark-mode .h1 {
+    padding: 0 25px;
+}
+
+.dark-mode section {
+    background-color: #3c3c4b;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.dark-mode button {
+    display: block;
+    margin: 10px auto;
+    border: 0.5px solid;
+    border-radius: 999px;
+    background-color: transparent;
+    color: #d8d8d8;
+    width: 400px;
+    height: 40px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+}
