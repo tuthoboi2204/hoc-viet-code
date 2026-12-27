@@ -1,0 +1,41 @@
+/*-- slider phải có chiều dài và chiều rộng để ép ảnh vào khung hình chung--*/
+.slider {
+    position: relative;
+    overflow: hidden;
+    width: 600px;       
+    height: 350px;
+}
+
+.slide-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    position: relative;
+    z-index: 1;
+}
+
+.slide img {
+    border-radius: 12px;
+    width: 600px;
+    height: 350px;
+}
+
+.slide h2 {
+    display: flex;
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    bottom: 80px;
+    color: aliceblue;
+}
+
+.slide p {
+    display: flex;
+    position: absolute;
+    z-index: 3;
+    padding: 0 2%;
+    bottom: 20px;
+    color: aliceblue;
+}
